@@ -1,6 +1,6 @@
-# SkipCore
+# Structcore
 
-SkipCore is a memory-based anomaly detection pipeline built around PatchCore-style kNN scoring, with optional:
+Structcore is a memory-based anomaly detection pipeline built around PatchCore-style kNN scoring, with optional:
 - category routing,
 - score-structure image-level refinement,
 - qualitative visualization (overlay/mask/bbox).
@@ -17,7 +17,7 @@ Tested in `ad_env` with:
 ## Installation
 
 ```bash
-cd /media/jjack/Extreme\ SSD/paper_codes/skipcore
+cd /media/jjack/Extreme\ SSD/paper_codes/Structcore
 
 # 1) Create/activate env
 conda create -n ad_env python=3.10 -y
@@ -58,20 +58,20 @@ Notes:
 ### 1) Train single category
 
 ```bash
-python -m skipcore.cli.train --config configs/mvtec_default.yaml --category screw
+python -m Structcore.cli.train --config configs/mvtec_default.yaml --category screw
 ```
 
 ### 2) Evaluate single category
 
 ```bash
-python -m skipcore.cli.eval --config configs/mvtec_default.yaml --category screw
+python -m Structcore.cli.eval --config configs/mvtec_default.yaml --category screw
 ```
 
 ### 3) Train/Eval all standard categories (MVTec/VisA presets)
 
 ```bash
-python -m skipcore.cli.train --config configs/mvtec_default.yaml --all
-python -m skipcore.cli.eval --config configs/mvtec_default.yaml --all
+python -m Structcore.cli.train --config configs/mvtec_default.yaml --all
+python -m Structcore.cli.eval --config configs/mvtec_default.yaml --all
 ```
 
 ### 4) Custom category names (example: geomedical)
@@ -79,8 +79,8 @@ python -m skipcore.cli.eval --config configs/mvtec_default.yaml --all
 For custom category sets, run per category explicitly:
 
 ```bash
-python -m skipcore.cli.train --config configs/geomedical_full100_trainallga_norouting_bbox.yaml --category DO_504
-python -m skipcore.cli.eval --config configs/geomedical_full100_trainallga_norouting_bbox.yaml --category DO_504
+python -m Structcore.cli.train --config configs/geomedical_full100_trainallga_norouting_bbox.yaml --category DO_504
+python -m Structcore.cli.eval --config configs/geomedical_full100_trainallga_norouting_bbox.yaml --category DO_504
 ```
 
 ## Outputs
