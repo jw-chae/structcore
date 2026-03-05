@@ -1,0 +1,17 @@
+# Runtime outputs
+runs/
+
+# Local experiment configs/docs excluded from this repo snapshot
+configs/
+docs/
+config/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Env and local files
+.venv/
+.env
+.DS_Store
